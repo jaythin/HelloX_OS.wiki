@@ -1,10 +1,11 @@
-# Welcome to the HelloX_OS wiki!
+##  Welcome to the HelloX_OS wiki!
 ![](https://github.com/jerryscript-project/jerryscript/blob/master/LOGO.png)
 # JerryScript: JavaScript engine for the Internet of Things
 [![License](https://img.shields.io/badge/licence-Apache%202.0-brightgreen.svg?style=flat)](LICENSE)
 [![Build Status](https://travis-ci.org/jerryscript-project/jerryscript.svg?branch=master)](https://travis-ci.org/jerryscript-project/jerryscript)
 
 JerryScript is a lightweight JavaScript engine for resource-constrained devices such as microcontrollers. It can run on devices with less than 64 KB of RAM and less than 200 KB of flash memory.
+
 
 Key characteristics of JerryScript:
 * Full ECMAScript 5.1 standard compliance
@@ -14,35 +15,35 @@ Key characteristics of JerryScript:
 * Snapshot support for precompiling JavaScript source code to byte code
 * Mature C API, easy to embed in applications
 
-Additional information can be found on our [project page](http://jerryscript.net) and [Wiki](https://github.com/jerryscript-project/jerryscript/wiki).
+>Additional information can be found on our [project page](http://jerryscript.net) and [Wiki](https://github.com/jerryscript-project/jerryscript/wiki).
 
-IRC channel: #jerryscript on [freenode](https://freenode.net)  
-Mailing list: jerryscript-dev@gna.org, you can subscribe [here](https://mail.gna.org/listinfo/jerryscript-dev) and access the mailing list archive [here](https://mail.gna.org/public/jerryscript-dev).
+>IRC channel: #jerryscript on [freenode](https://freenode.net)  
+>Mailing list: jerryscript-dev@gna.org, you can subscribe [here](https://mail.gna.org/listinfo/jerryscript-dev) and access the mailing list archive [here](https://mail.gna.org/public/jerryscript-dev).
 
-## Quick Start
-### Getting the sources
+## 1 Quick Start
+### 1.1 Getting the sources
 ```bash
 git clone https://github.com/jerryscript-project/jerryscript.git
 cd jerryscript
 ```
 
-### Building JerryScript
+### 1.2 Building JerryScript
 ```bash
 python tools/build.py
 ```
 
 For additional information see [Getting Started](docs/01.GETTING-STARTED.md).
 
-## Documentation
+## 2 Documentation
 - [Getting Started](docs/01.GETTING-STARTED.md)
 - [API Reference](docs/02.API-REFERENCE.md)
 - [API Example](docs/03.API-EXAMPLE.md)
 - [Internals](docs/04.INTERNALS.md)
 
-## Contributing
+## 3 Contributing
 The project can only accept contributions which are licensed under the [Apache License 2.0](LICENSE) and are signed according to the JerryScript [Developer's Certificate of Origin](DCO.md). For further information please see our [Contribution Guidelines](CONTRIBUTING.md).
 
-## License
+## 4 License
 JerryScript is open source software under the [Apache License 2.0](LICENSE). Complete license and copyright information can be found in the source code.
 
 > Copyright JS Foundation and other contributors, http://js.foundation
